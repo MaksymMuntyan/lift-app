@@ -2,7 +2,7 @@
   "version": 2,
   "user": 2,
   "userName": "Laura",
-  "exportDate": "2026-12-03T18:41:10.049Z",
+  "exportDate": "2026-12-03T18:44:24.147Z",
   "exercises": [
     {
       "id": "mpn6ru5l2mls",
@@ -6383,14 +6383,6 @@
       "notes": "Medium (recovery week)",
       "status": "done",
       "sessionId": "mx3z3ugkhb8p"
-    },
-    {
-      "id": "mvzszuf60zjw",
-      "date": "2026-12-02",
-      "distance": 8,
-      "notes": "Long run (recovery week)",
-      "status": "done",
-      "sessionId": "mx7whrkg6aib"
     },
     {
       "id": "mvzszuf6uctj",
