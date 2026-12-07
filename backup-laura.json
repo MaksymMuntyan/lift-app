@@ -2,7 +2,7 @@
   "version": 2,
   "user": 2,
   "userName": "Laura",
-  "exportDate": "2026-12-03T18:45:14.908Z",
+  "exportDate": "2026-12-07T05:26:45.299Z",
   "exercises": [
     {
       "id": "mpn6ru5l2mls",
@@ -6407,7 +6407,7 @@
       "date": "2026-12-06",
       "distance": 1.5,
       "notes": "Easy (recovery week)",
-      "status": "planned",
+      "status": "skipped",
       "sessionId": null
     },
     {
