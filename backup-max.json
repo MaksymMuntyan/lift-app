@@ -2,7 +2,7 @@
   "version": 2,
   "user": 1,
   "userName": "Max",
-  "exportDate": "2026-12-12T19:37:00.948Z",
+  "exportDate": "2026-12-12T19:37:08.139Z",
   "exercises": [
     {
       "id": "mo7op0hbqd0d",
@@ -14993,6 +14993,15 @@
       "icon": "🏃",
       "notes": "Easy",
       "distance": 4
+    },
+    {
+      "id": "mxktgeomww89",
+      "date": "2026-12-11",
+      "type": "running",
+      "label": "Running",
+      "icon": "🏃",
+      "notes": null,
+      "distance": 5
     }
   ],
   "runplan": [
@@ -15209,8 +15218,8 @@
       "date": "2026-12-11",
       "distance": 5,
       "notes": null,
-      "status": "planned",
-      "sessionId": null
+      "status": "done",
+      "sessionId": "mxktgeomww89"
     },
     {
       "id": "mvzrkzp360c9",
