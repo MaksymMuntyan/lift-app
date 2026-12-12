@@ -2,7 +2,7 @@
   "version": 2,
   "user": 1,
   "userName": "Max",
-  "exportDate": "2026-12-12T19:37:08.139Z",
+  "exportDate": "2026-12-12T20:11:04.428Z",
   "exercises": [
     {
       "id": "mo7op0hbqd0d",
@@ -153,7 +153,7 @@
       "barbell": false
     },
     {
-      "id": "mqjk5j2ifwgs",
+      "id": "mxkuedssc1wv",
       "name": "Farmer’s Walk",
       "category": "Forearm",
       "barbell": false,
@@ -13762,6 +13762,89 @@
           "setNum": 2,
           "weight": 0,
           "reps": 14,
+          "bodyweight": null
+        }
+      ]
+    },
+    {
+      "id": "mxktgklgfuqh",
+      "date": "2026-12-12",
+      "routineId": "mpmw45xwh5mb",
+      "routineName": "Free",
+      "dayId": "mpmw3y5ai7wg",
+      "dayName": "Day A",
+      "bodyweight": null,
+      "sets": [
+        {
+          "exerciseId": "mn5gy4vx38pt",
+          "exerciseName": "Cable Crunch",
+          "setNum": 1,
+          "weight": 175,
+          "reps": 10,
+          "bodyweight": null
+        },
+        {
+          "exerciseId": "mn5gy4vx38pt",
+          "exerciseName": "Cable Crunch",
+          "setNum": 2,
+          "weight": 175,
+          "reps": 10,
+          "bodyweight": null
+        },
+        {
+          "exerciseId": "mn5gy4vx38pt",
+          "exerciseName": "Cable Crunch",
+          "setNum": 3,
+          "weight": 175,
+          "reps": 8,
+          "bodyweight": null
+        },
+        {
+          "exerciseId": "mn5gy4vx6det",
+          "exerciseName": "Barbell Shrug",
+          "setNum": 1,
+          "weight": 305,
+          "reps": 12,
+          "bodyweight": null
+        },
+        {
+          "exerciseId": "mn5gy4vx6det",
+          "exerciseName": "Barbell Shrug",
+          "setNum": 2,
+          "weight": 305,
+          "reps": 12,
+          "bodyweight": null
+        },
+        {
+          "exerciseId": "mn5gy4vx6det",
+          "exerciseName": "Barbell Shrug",
+          "setNum": 3,
+          "weight": 305,
+          "reps": 12,
+          "bodyweight": null
+        },
+        {
+          "exerciseId": "mxkuedssc1wv",
+          "exerciseName": "Farmer’s Walk",
+          "setNum": 1,
+          "weight": 67,
+          "reps": 5,
+          "bodyweight": null
+        },
+        {
+          "exerciseId": "mxkuedssc1wv",
+          "exerciseName": "Farmer’s Walk",
+          "setNum": 2,
+          "weight": 67,
+          "reps": 5,
+          "bodyweight": null
+        },
+        {
+          "exerciseId": "mxkuedssc1wv",
+          "exerciseName": "Farmer’s Walk",
+          "setNum": 3,
+          "weight": 67,
+          "reps": 4,
           "bodyweight": null
         }
       ]
