@@ -2,7 +2,7 @@
   "version": 2,
   "user": 1,
   "userName": "Max",
-  "exportDate": "2026-12-12T19:36:43.043Z",
+  "exportDate": "2026-12-12T19:36:55.268Z",
   "exercises": [
     {
       "id": "mo7op0hbqd0d",
@@ -15169,7 +15169,7 @@
       "date": "2026-12-02",
       "distance": 10,
       "notes": "Long run",
-      "status": "planned",
+      "status": "skipped",
       "sessionId": null
     },
     {
@@ -15177,7 +15177,7 @@
       "date": "2026-12-05",
       "distance": 5,
       "notes": "15 min tempo",
-      "status": "planned",
+      "status": "skipped",
       "sessionId": null
     },
     {
@@ -15185,7 +15185,7 @@
       "date": "2026-12-06",
       "distance": 5,
       "notes": "Easy",
-      "status": "planned",
+      "status": "skipped",
       "sessionId": null
     },
     {
@@ -15193,7 +15193,7 @@
       "date": "2026-12-07",
       "distance": 4,
       "notes": "Easy (recovery week)",
-      "status": "planned",
+      "status": "skipped",
       "sessionId": null
     },
     {
@@ -15201,7 +15201,7 @@
       "date": "2026-12-09",
       "distance": 8,
       "notes": "Long run (recovery week)",
-      "status": "planned",
+      "status": "skipped",
       "sessionId": null
     },
     {
