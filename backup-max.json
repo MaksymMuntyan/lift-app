@@ -2,7 +2,7 @@
   "version": 2,
   "user": 1,
   "userName": "Max",
-  "exportDate": "2026-12-12T19:36:55.268Z",
+  "exportDate": "2026-12-12T19:37:00.948Z",
   "exercises": [
     {
       "id": "mo7op0hbqd0d",
@@ -15202,6 +15202,14 @@
       "distance": 8,
       "notes": "Long run (recovery week)",
       "status": "skipped",
+      "sessionId": null
+    },
+    {
+      "id": "mxktg95la3al",
+      "date": "2026-12-11",
+      "distance": 5,
+      "notes": null,
+      "status": "planned",
       "sessionId": null
     },
     {
