@@ -2,7 +2,7 @@
   "version": 2,
   "user": 1,
   "userName": "Max",
-  "exportDate": "2026-12-12T20:11:04.428Z",
+  "exportDate": "2026-12-14T18:50:52.868Z",
   "exercises": [
     {
       "id": "mo7op0hbqd0d",
@@ -13848,6 +13848,89 @@
           "bodyweight": null
         }
       ]
+    },
+    {
+      "id": "mxnl8o4fzmmz",
+      "date": "2026-12-14",
+      "routineId": "mpmw45xwh5mb",
+      "routineName": "Free",
+      "dayId": "mpmw3y5ai7wg",
+      "dayName": "Day A",
+      "bodyweight": null,
+      "sets": [
+        {
+          "exerciseId": "mn5gy4vxzw9a",
+          "exerciseName": "Weighted Dip",
+          "setNum": 1,
+          "weight": 45,
+          "reps": 10,
+          "bodyweight": null
+        },
+        {
+          "exerciseId": "mn5gy4vxzw9a",
+          "exerciseName": "Weighted Dip",
+          "setNum": 2,
+          "weight": 45,
+          "reps": 10,
+          "bodyweight": null
+        },
+        {
+          "exerciseId": "mn5gy4vxzw9a",
+          "exerciseName": "Weighted Dip",
+          "setNum": 3,
+          "weight": 45,
+          "reps": 9,
+          "bodyweight": null
+        },
+        {
+          "exerciseId": "mwjl0bt9gu3g",
+          "exerciseName": "Slow Pull-Up",
+          "setNum": 1,
+          "weight": 0,
+          "reps": 12,
+          "bodyweight": null
+        },
+        {
+          "exerciseId": "mwjl0bt9gu3g",
+          "exerciseName": "Slow Pull-Up",
+          "setNum": 2,
+          "weight": 0,
+          "reps": 10,
+          "bodyweight": null
+        },
+        {
+          "exerciseId": "mwjl0bt9gu3g",
+          "exerciseName": "Slow Pull-Up",
+          "setNum": 3,
+          "weight": 0,
+          "reps": 11,
+          "bodyweight": null
+        },
+        {
+          "exerciseId": "mpmx3h3px614",
+          "exerciseName": "Paralette Push-Up",
+          "setNum": 1,
+          "weight": 0,
+          "reps": 12,
+          "bodyweight": null
+        },
+        {
+          "exerciseId": "mpmx3h3px614",
+          "exerciseName": "Paralette Push-Up",
+          "setNum": 2,
+          "weight": 0,
+          "reps": 10,
+          "bodyweight": null
+        },
+        {
+          "exerciseId": "mpmx3h3px614",
+          "exerciseName": "Paralette Push-Up",
+          "setNum": 3,
+          "weight": 0,
+          "reps": 7,
+          "bodyweight": null
+        }
+      ]
     }
   ],
   "bodyweights": [
@@ -14114,6 +14197,10 @@
     {
       "date": "2026-10-26",
       "weight": 159.6
+    },
+    {
+      "date": "2026-12-13",
+      "weight": 156
     }
   ],
   "cardio": [
