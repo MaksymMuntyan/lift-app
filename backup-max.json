@@ -2,7 +2,7 @@
   "version": 2,
   "user": 1,
   "userName": "Max",
-  "exportDate": "2026-12-14T18:50:52.868Z",
+  "exportDate": "2026-12-14T20:14:32.805Z",
   "exercises": [
     {
       "id": "mo7op0hbqd0d",
@@ -15396,7 +15396,7 @@
       "date": "2026-12-12",
       "distance": 4,
       "notes": "Easy + strides (recovery week)",
-      "status": "planned",
+      "status": "skipped",
       "sessionId": null
     },
     {
@@ -15404,7 +15404,7 @@
       "date": "2026-12-13",
       "distance": 5,
       "notes": "Easy (recovery week)",
-      "status": "planned",
+      "status": "skipped",
       "sessionId": null
     },
     {
