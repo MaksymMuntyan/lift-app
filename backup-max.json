@@ -2,7 +2,7 @@
   "version": 2,
   "user": 1,
   "userName": "Max",
-  "exportDate": "2026-12-15T23:21:24.492Z",
+  "exportDate": "2026-12-16T18:33:46.520Z",
   "exercises": [
     {
       "id": "mo7op0hbqd0d",
@@ -321,6 +321,15 @@
       "category": "Posterior Chain",
       "bodyweight": false,
       "barbell": true
+    },
+    {
+      "id": "mxqgeo94377l",
+      "name": "Reverse Cable Crunch",
+      "category": "Abs",
+      "barbell": false,
+      "cable": true,
+      "bodyweight": false,
+      "dumbbell": false
     },
     {
       "id": "mpe4l2javo45",
@@ -13928,6 +13937,89 @@
           "setNum": 3,
           "weight": 0,
           "reps": 7,
+          "bodyweight": null
+        }
+      ]
+    },
+    {
+      "id": "mxqfwkg122oa",
+      "date": "2026-12-16",
+      "routineId": "mpmw45xwh5mb",
+      "routineName": "Free",
+      "dayId": "mpmw3y5ai7wg",
+      "dayName": "Day A",
+      "bodyweight": null,
+      "sets": [
+        {
+          "exerciseId": "mn5gy4vx6det",
+          "exerciseName": "Barbell Shrug",
+          "setNum": 1,
+          "weight": 305,
+          "reps": 12,
+          "bodyweight": null
+        },
+        {
+          "exerciseId": "mn5gy4vx6det",
+          "exerciseName": "Barbell Shrug",
+          "setNum": 2,
+          "weight": 305,
+          "reps": 12,
+          "bodyweight": null
+        },
+        {
+          "exerciseId": "mn5gy4vx6det",
+          "exerciseName": "Barbell Shrug",
+          "setNum": 3,
+          "weight": 305,
+          "reps": 12,
+          "bodyweight": null
+        },
+        {
+          "exerciseId": "mxqgeo94377l",
+          "exerciseName": "Reverse Cable Crunch",
+          "setNum": 1,
+          "weight": 115,
+          "reps": 12,
+          "bodyweight": null
+        },
+        {
+          "exerciseId": "mxqgeo94377l",
+          "exerciseName": "Reverse Cable Crunch",
+          "setNum": 2,
+          "weight": 115,
+          "reps": 12,
+          "bodyweight": null
+        },
+        {
+          "exerciseId": "mxqgeo94377l",
+          "exerciseName": "Reverse Cable Crunch",
+          "setNum": 3,
+          "weight": 115,
+          "reps": 12,
+          "bodyweight": null
+        },
+        {
+          "exerciseId": "mxkuedssc1wv",
+          "exerciseName": "Farmer’s Walk",
+          "setNum": 1,
+          "weight": 67,
+          "reps": 5,
+          "bodyweight": null
+        },
+        {
+          "exerciseId": "mxkuedssc1wv",
+          "exerciseName": "Farmer’s Walk",
+          "setNum": 2,
+          "weight": 67,
+          "reps": 5,
+          "bodyweight": null
+        },
+        {
+          "exerciseId": "mxkuedssc1wv",
+          "exerciseName": "Farmer’s Walk",
+          "setNum": 3,
+          "weight": 67,
+          "reps": 5,
           "bodyweight": null
         }
       ]
