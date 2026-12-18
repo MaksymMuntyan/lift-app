@@ -2,7 +2,7 @@
   "version": 2,
   "user": 1,
   "userName": "Max",
-  "exportDate": "2026-12-18T18:06:28.629Z",
+  "exportDate": "2026-12-18T18:54:07.895Z",
   "exercises": [
     {
       "id": "mo7op0hbqd0d",
@@ -14020,6 +14020,89 @@
           "setNum": 3,
           "weight": 67,
           "reps": 5,
+          "bodyweight": null
+        }
+      ]
+    },
+    {
+      "id": "mxtav05162xj",
+      "date": "2026-12-18",
+      "routineId": "mpmw45xwh5mb",
+      "routineName": "Free",
+      "dayId": "mpmw3y5ai7wg",
+      "dayName": "Day A",
+      "bodyweight": null,
+      "sets": [
+        {
+          "exerciseId": "mn5gy4vxska4",
+          "exerciseName": "Cable Row",
+          "setNum": 1,
+          "weight": 230,
+          "reps": 12,
+          "bodyweight": null
+        },
+        {
+          "exerciseId": "mn5gy4vxska4",
+          "exerciseName": "Cable Row",
+          "setNum": 2,
+          "weight": 230,
+          "reps": 10,
+          "bodyweight": null
+        },
+        {
+          "exerciseId": "mn5gy4vxska4",
+          "exerciseName": "Cable Row",
+          "setNum": 3,
+          "weight": 230,
+          "reps": 10,
+          "bodyweight": null
+        },
+        {
+          "exerciseId": "morg30tq5q4n",
+          "exerciseName": "Dumbbell Bench Press",
+          "setNum": 1,
+          "weight": 67,
+          "reps": 6,
+          "bodyweight": null
+        },
+        {
+          "exerciseId": "morg30tq5q4n",
+          "exerciseName": "Dumbbell Bench Press",
+          "setNum": 2,
+          "weight": 67,
+          "reps": 6,
+          "bodyweight": null
+        },
+        {
+          "exerciseId": "mx3lruu2kd4a",
+          "exerciseName": "Slow Parallel Chin-Up",
+          "setNum": 1,
+          "weight": 0,
+          "reps": 10,
+          "bodyweight": null
+        },
+        {
+          "exerciseId": "mx3lruu2kd4a",
+          "exerciseName": "Slow Parallel Chin-Up",
+          "setNum": 2,
+          "weight": 0,
+          "reps": 8,
+          "bodyweight": null
+        },
+        {
+          "exerciseId": "mx3lruu2kd4a",
+          "exerciseName": "Slow Parallel Chin-Up",
+          "setNum": 3,
+          "weight": 0,
+          "reps": 7,
+          "bodyweight": null
+        },
+        {
+          "exerciseId": "mn5gy4vxbfkf",
+          "exerciseName": "Tricep Pushdown",
+          "setNum": 1,
+          "weight": 110,
+          "reps": 10,
           "bodyweight": null
         }
       ]
