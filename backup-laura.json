@@ -2,7 +2,7 @@
   "version": 2,
   "user": 2,
   "userName": "Laura",
-  "exportDate": "2026-12-20T02:25:48.382Z",
+  "exportDate": "2026-12-20T02:26:52.955Z",
   "exercises": [
     {
       "id": "mpn6ru5l2mls",
@@ -7011,6 +7011,14 @@
       "notes": "Long run",
       "status": "done",
       "sessionId": "mxv84xamf5iy"
+    },
+    {
+      "id": "mxv86b4jsyrf",
+      "date": "2026-12-19",
+      "distance": 2,
+      "notes": "17.3",
+      "status": "planned",
+      "sessionId": null
     },
     {
       "id": "mvzszuf6b8mr",
