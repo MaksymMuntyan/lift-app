@@ -2,7 +2,7 @@
   "version": 2,
   "user": 2,
   "userName": "Laura",
-  "exportDate": "2026-12-20T02:24:59.795Z",
+  "exportDate": "2026-12-20T02:25:48.382Z",
   "exercises": [
     {
       "id": "mpn6ru5l2mls",
@@ -6671,6 +6671,16 @@
       "notes": "Medium",
       "distance": 5,
       "duration": 58
+    },
+    {
+      "id": "mxv84xamf5iy",
+      "date": "2026-12-16",
+      "type": "running",
+      "label": "Running",
+      "icon": "🏃",
+      "notes": "Long run",
+      "distance": 12,
+      "duration": 140
     }
   ],
   "runplan": [
@@ -6999,8 +7009,8 @@
       "date": "2026-12-16",
       "distance": 12,
       "notes": "Long run",
-      "status": "planned",
-      "sessionId": null
+      "status": "done",
+      "sessionId": "mxv84xamf5iy"
     },
     {
       "id": "mvzszuf6b8mr",
