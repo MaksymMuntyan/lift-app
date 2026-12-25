@@ -2,7 +2,7 @@
   "version": 2,
   "user": 2,
   "userName": "Laura",
-  "exportDate": "2026-12-25T23:01:35.537Z",
+  "exportDate": "2026-12-25T23:02:27.824Z",
   "exercises": [
     {
       "id": "mpn6ru5l2mls",
@@ -6699,6 +6699,16 @@
       "icon": "🏃",
       "notes": "Medium (recovery week)",
       "distance": 5
+    },
+    {
+      "id": "my3lijad912u",
+      "date": "2026-12-25",
+      "type": "running",
+      "label": "Running",
+      "icon": "🏃",
+      "notes": "Long run (recovery week)",
+      "distance": 10.3,
+      "duration": 118
     }
   ],
   "runplan": [
@@ -7059,8 +7069,8 @@
       "date": "2026-12-23",
       "distance": 10,
       "notes": "Long run (recovery week)",
-      "status": "planned",
-      "sessionId": null
+      "status": "done",
+      "sessionId": "my3lijad912u"
     },
     {
       "id": "mvzszuf6a5zx",
